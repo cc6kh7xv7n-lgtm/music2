@@ -1,0 +1,148 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Listen to and view lyrics for Badman Gangster by Asake. Interactive audio player with full lyrics and music video.">
+        <meta name="theme-color" content="#7c3aed">
+        <link rel="icon" href="badman.jpg" type="image/jpeg">
+        <link rel="stylesheet" href="./style.css">
+        <title>Badman Gangster - Lyrics & Audio | Asake</title>
+    </head>
+    <body>
+        <header>
+            <div class="header-content">
+                <h1>Badmangangster</h1>
+                <h4>song by asake</h4>
+                <a href="https://www.youtube.com/watch?v=oPSQuCNXkAo&list=RDoPSQuCNXkAo&start_radio=1" title="Watch original video on YouTube" class="header-link" rel="noopener noreferrer" target="_blank" aria-label="Watch on YouTube">
+                    ▶ Original Video
+                </a>
+            </div>
+            <hr>
+        </header>
+
+        <main>
+            <section class="artist-section" aria-label="Artist image">
+                <a href="badman.jpg" title="View Asake in high resolution" rel="noopener">
+                    <img src="badman.jpg" alt="Asake performing Badman Gangster" width="400" height="400" loading="lazy">
+                </a>
+            </section>
+            <hr>
+
+            <section class="audio-section" aria-label="Audio player section">
+                <h2>Badman Gangster</h2>
+                <div class="audio-player">
+                    <audio id="audioPlayer" preload="metadata">
+                        <source src="   asakebadman.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                    
+                    <div class="player-controls" role="group" aria-label="Audio player controls">
+                        <button class="play-btn" id="playBtn" aria-label="Play or pause audio" aria-pressed="false">
+                            <span class="play-icon">▶</span>
+                        </button>
+                        
+                        <div class="progress-container">
+                            <span class="time-display" id="currentTime" aria-label="Current time">0:00</span>
+                            <div class="progress-bar">
+                                <div class="progress-fill" id="progressFill"></div>
+                                <input type="range" id="progressInput" min="0" max="100" value="0" class="progress-slider" aria-label="Seek timeline">
+                            </div>
+                            <span class="time-display" id="duration" aria-label="Total duration">0:00</span>
+                        </div>
+                        
+                        <div class="volume-container">
+                            <label for="volumeInput" class="volume-icon" title="Volume control">🔊</label>
+                            <input type="range" id="volumeInput" min="0" max="100" value="70" class="volume-slider" aria-label="Volume control">
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <hr>
+
+            <section class="video-section" aria-label="Video preview">
+                <img src="centralcee-asake.gif" alt="Centralcee and Asake performing together" width="400" height="400" loading="lazy">
+            </section>
+            <hr>
+
+            <section class="lyrics-section" aria-label="Lyrics section">
+                <div class="lyrics-wrapper">
+                <button class="toggle-lyrics-btn" id="toggleLyricsBtn" aria-expanded="false" aria-controls="lyricsContainer">Show Lyrics</button>
+                <div id="lyricsContainer" class="lyrics-hidden">
+                   <pre>
+                                Omo kon lo, omo kon bo
+                        This is my life, I ain't gon' lie, this is my shit
+                        As a bad boy, we get OT
+                        Stacking paper, play nicely, Leo Messi
+                        Thank God we dey alive
+                        More blessings, seeing clearly, Angeli
+                        I no send anybody
+                        Person wey see me, naim mercy
+                        I be omo Naija o, living my life mi o sa o
+                        Padi mi rabba, mo wa o
+                        Carry your wahala go far o
+                        Baby mi, go down low, down
+                        She love badman gangsta o
+                        Elle aime les vrais gangstas
+                        Ceux qui sont pas instables
+                        Love, street, love, money, my life
+                        Jeune africain, congolais ambitieux
+                        J'ressens quand même une douleur malgré ta présence
+                        Reçois, "quality vibe", my guy
+                        Mamacita, il m'reste peu de temps pour toi
+                        Mh-mh-mh, j'sais pas où j'vais passer la night
+                        Vers Makala ou Marbella, 'bella
+                        Près des îles ou des favelas, 'elas, 'elas
+                        Mh-mh-mh, j'sais pas où j'vais passer la night
+                        Vers Makala ou Marbella, 'bella
+                        Près des îles ou des favelas, 'elas, 'elas
+                        Omo kon lo, omo kon bo
+                        This is my life, I ain't gon' lie, this is my shit
+                        As a bad boy, we get OT
+                        Stacking paper, play nicely, Leo Messi
+                        Thank God we dey alive
+                        More blessings, seeing clearly, Angeli
+                        I no send anybody
+                        Person wey see me, naim mercy
+                        I be omo Naija o, Iiving my life mi o sa o
+                        Padi mi rabba, mo wa o
+                        Carry your wahala go far o
+                        Baby mi, go down low, down
+                        She love badman gangsta o
+                        Elle aime les vrais gangstas
+                        Ceux qui sont pas instables
+                        Love, street, love, money, my life
+                        Mh-mh-mh, j'sais pas où j'vais passer la night
+                        Vers Makala ou Marbella, 'bella
+                        Près des îles ou des favelas, 'elas, 'elas
+                        Mh-mh-mh, j'sais pas où j'vais passer la night
+                        Vers Makala ou Marbella, 'bella
+                        Près des îles ou des favelas, 'elas, 'elas
+                    </pre>
+                </div>
+                </div>
+            </section>
+            <hr>
+        </main>
+
+        <footer>
+            <nav aria-label="Footer navigation">
+                <ul>
+                    <li>
+                        <a href="https://www.google.com/" target="_blank" rel="noopener noreferrer" title="Search for more lyrics">
+                            Find more lyrics
+                        </a>
+                    </li>
+                    <li>
+                        <a href="index.html" title="Go to full lyrics page">
+                            Full Lyrics
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+            <hr>
+        </footer>
+
+        <script src="./script.js"></script>
+    </body>
+    </html>
